@@ -53,6 +53,16 @@
       "sha256": "a76c8a74165225c5e749da455c88756fb55a601bd3cbeeafc00651e1649d2597"
     },
     {
+      "name": "TP-Link TD-W8961N",
+      "packageName": "dev.routerhub.extension.tplinkw8961n",
+      "versionCode": 1,
+      "versionName": "1.0.0",
+      "apiVersion": 5,
+      "apk": "apk/dev.routerhub.extension.tplinkw8961n-v1.0.0.apk",
+      "size": 82262,
+      "sha256": "64a60042ef4eca923405b6bb7d75fdd6dd682b864495db2b2162e5a7d479dc3d"
+    },
+    {
       "name": "TP-Link Wi-Fi routers",
       "packageName": "dev.routerhub.extension.tplinkwr",
       "versionCode": 2,
