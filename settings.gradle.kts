@@ -34,6 +34,7 @@ rootProject.name = "routerhub-extensions"
 
 include(":extensions:tplink-adsl")
 include(":extensions:tplink-wr")
+include(":extensions:tplink-w8961n")
 include(":extensions:tenda-ac")
 include(":extensions:openwrt-ssh")
 include(":extensions:openwrt-ubus")
